@@ -1,0 +1,20 @@
+[
+  {
+    "id": "club-website",
+    "title": "The Catalyst Club Website",
+    "description": "Central hub featuring an interactive Three.js 3D core, department explorer, and founding team directory.",
+    "department": "Technology Department",
+    "status": "In Progress",
+    "tags": ["Next.js", "React", "Three.js"],
+    "repoUrl": ""
+  },
+  {
+    "id": "catalyst-3d-lab",
+    "title": "Interactive 3D Asset & Shader Lab",
+    "description": "WebGL sandbox for testing GLTF models, procedural lighting, and interactive UI depth effects.",
+    "department": "Product Department",
+    "status": "Active",
+    "tags": ["WebGL", "Three.js", "3D UI"],
+    "repoUrl": ""
+  }
+]

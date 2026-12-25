@@ -1,0 +1,234 @@
+[
+  {
+    "id": "ojus",
+    "name": "Ojus",
+    "role": "President / Founder",
+    "department": "Strategy Department",
+    "tier": "Leadership",
+    "mainQuestion": "",
+    "responsibilities": [
+      "Vision & Strategy: define long-term direction, major priorities, and club identity",
+      "Product & Startup Direction: identify promising ideas and ensure products solve real problems",
+      "External Relations: connect with founders, investors, incubators, mentors, and alumni",
+      "Final Decision Making: resolve conflicts and maintain alignment"
+    ],
+    "focusAreas": ["Vision & Strategy", "Startup Direction", "External Relations"],
+    "avatar": "/images/team-placeholder.png",
+    "github": ""
+  },
+  {
+    "id": "yuvi",
+    "name": "Yuvi",
+    "role": "COO / Operations Head",
+    "department": "Operations Department",
+    "tier": "Operations",
+    "mainQuestion": "Are we actually executing?",
+    "responsibilities": [
+      "Execution System: convert plans into action, track progress, and enforce deadlines",
+      "Internal Operations: schedule meetings, maintain workflow, and coordinate teams",
+      "Project Management: track every ongoing project and keep teams moving"
+    ],
+    "focusAreas": ["Execution System", "Internal Operations", "Project Management"],
+    "avatar": "/images/team-placeholder.png",
+    "github": ""
+  },
+  {
+    "id": "janvi",
+    "name": "Janvi",
+    "role": "COO / Operations Head",
+    "department": "Operations Department",
+    "tier": "Operations",
+    "mainQuestion": "Are we actually executing?",
+    "responsibilities": [
+      "Execution System: convert plans into action, track progress, and enforce deadlines",
+      "Internal Operations: schedule meetings, maintain workflow, and coordinate teams",
+      "Project Management: track every ongoing project and keep teams moving"
+    ],
+    "focusAreas": ["Execution System", "Internal Operations", "Project Management"],
+    "avatar": "/images/team-placeholder.png",
+    "github": ""
+  },
+  {
+    "id": "prateek",
+    "name": "Prateek",
+    "role": "CTO / Technical Head",
+    "department": "Technology Department",
+    "tier": "Technology",
+    "mainQuestion": "Can we technically build this?",
+    "responsibilities": [
+      "Technical Direction: decide technology standards and review architecture decisions",
+      "Development System: manage GitHub structure, coding practices, and deployments",
+      "AI Infrastructure: oversee AI tools, APIs, automation, and technical research",
+      "Technical Mentorship: guide members who want to build"
+    ],
+    "focusAreas": ["Architecture", "AI Infrastructure", "Dev Systems", "Mentorship"],
+    "avatar": "/images/team-placeholder.png",
+    "github": ""
+  },
+  {
+    "id": "abhinesh",
+    "name": "Abhinesh",
+    "role": "CTO / Technical Head",
+    "department": "Technology Department",
+    "tier": "Technology",
+    "mainQuestion": "Can we technically build this?",
+    "responsibilities": [
+      "Technical Direction: decide technology standards and review architecture decisions",
+      "Development System: manage GitHub structure, coding practices, and deployments",
+      "AI Infrastructure: oversee AI tools, APIs, automation, and technical research",
+      "Technical Mentorship: guide members who want to build"
+    ],
+    "focusAreas": ["Architecture", "AI Infrastructure", "Dev Systems", "Mentorship"],
+    "avatar": "/images/team-placeholder.png",
+    "github": ""
+  },
+  {
+    "id": "prathamesh",
+    "name": "Prathamesh",
+    "role": "CTO / Technical Head",
+    "department": "Technology Department",
+    "tier": "Technology",
+    "mainQuestion": "Can we technically build this?",
+    "responsibilities": [
+      "Technical Direction: decide technology standards and review architecture decisions",
+      "Development System: manage GitHub structure, coding practices, and deployments",
+      "AI Infrastructure: oversee AI tools, APIs, automation, and technical research",
+      "Technical Mentorship: guide members who want to build"
+    ],
+    "focusAreas": ["Architecture", "AI Infrastructure", "Dev Systems", "Mentorship"],
+    "avatar": "/images/team-placeholder.png",
+    "github": ""
+  },
+  {
+    "id": "parag",
+    "name": "Parag",
+    "role": "CPO / Product & Innovation Head",
+    "department": "Product Department",
+    "tier": "Product",
+    "mainQuestion": "Are we building something people actually need?",
+    "responsibilities": [
+      "Idea Discovery: find problems worth solving and research opportunities",
+      "Product Thinking: define user problems, features, and MVP scope",
+      "Prototyping: build quick experiments and test ideas",
+      "Innovation Culture: encourage hackathons and experimentation"
+    ],
+    "focusAreas": ["Idea Discovery", "MVP Scope", "Prototyping", "Hackathons"],
+    "avatar": "/images/team-placeholder.png",
+    "github": ""
+  },
+  {
+    "id": "harshita",
+    "name": "Harshita",
+    "role": "CPO / Product & Innovation Head",
+    "department": "Product Department",
+    "tier": "Product",
+    "mainQuestion": "Are we building something people actually need?",
+    "responsibilities": [
+      "Idea Discovery: find problems worth solving and research opportunities",
+      "Product Thinking: define user problems, features, and MVP scope",
+      "Prototyping: build quick experiments and test ideas",
+      "Innovation Culture: encourage hackathons and experimentation"
+    ],
+    "focusAreas": ["Idea Discovery", "MVP Scope", "Prototyping", "Hackathons"],
+    "avatar": "/images/team-placeholder.png",
+    "github": ""
+  },
+  {
+    "id": "mahati",
+    "name": "Mahati",
+    "role": "Community & Growth Head",
+    "department": "Community Department",
+    "tier": "Community",
+    "mainQuestion": "How do we grow the community?",
+    "responsibilities": [
+      "Member Management: recruit students, build community culture, and manage engagement",
+      "Communication: handle announcements, social presence, and internal updates",
+      "Events: organize workshops, build sessions, and community activities"
+    ],
+    "focusAreas": ["Recruitment", "Communication", "Workshops & Events"],
+    "avatar": "/images/team-placeholder.png",
+    "github": ""
+  },
+  {
+    "id": "christo",
+    "name": "Christo",
+    "role": "Community & Growth Head",
+    "department": "Community Department",
+    "tier": "Community",
+    "mainQuestion": "How do we grow the community?",
+    "responsibilities": [
+      "Member Management: recruit students, build community culture, and manage engagement",
+      "Communication: handle announcements, social presence, and internal updates",
+      "Events: organize workshops, build sessions, and community activities"
+    ],
+    "focusAreas": ["Recruitment", "Communication", "Workshops & Events"],
+    "avatar": "/images/team-placeholder.png",
+    "github": ""
+  },
+  {
+    "id": "krishna",
+    "name": "Krishna",
+    "role": "Design & Branding Lead",
+    "department": "Design & Branding",
+    "tier": "Design",
+    "mainQuestion": "",
+    "responsibilities": [
+      "UI/UX design across club products",
+      "Club branding and visual identity",
+      "Website design and visual polish",
+      "Presentations and pitch decks"
+    ],
+    "focusAreas": ["UI/UX", "Branding", "Website", "Presentations"],
+    "avatar": "/images/team-placeholder.png",
+    "github": ""
+  },
+  {
+    "id": "rishabh",
+    "name": "Rishabh",
+    "role": "Partnerships Lead",
+    "department": "External Relations Department",
+    "tier": "Partnerships",
+    "mainQuestion": "",
+    "responsibilities": [
+      "Securing sponsorships for club initiatives and events",
+      "Building and maintaining industry connections"
+    ],
+    "focusAreas": ["Sponsorships", "Industry Connections"],
+    "avatar": "/images/team-placeholder.png",
+    "github": ""
+  },
+  {
+    "id": "ujaan",
+    "name": "Ujaan",
+    "role": "Client Outreach & Business Development",
+    "department": "Client Outreach & Business Development",
+    "tier": "Business",
+    "mainQuestion": "",
+    "responsibilities": [
+      "Managing external client relationships",
+      "Delivering digital solutions for clients",
+      "Driving revenue initiatives",
+      "Leading client outreach outside of India"
+    ],
+    "focusAreas": ["External Clients", "Digital Solutions", "Revenue", "Global Outreach"],
+    "avatar": "/images/team-placeholder.png",
+    "github": ""
+  },
+  {
+    "id": "aafiya",
+    "name": "Aafiya",
+    "role": "Client Outreach & Business Development",
+    "department": "Client Outreach & Business Development",
+    "tier": "Business",
+    "mainQuestion": "",
+    "responsibilities": [
+      "Managing external client relationships",
+      "Delivering digital solutions for clients",
+      "Driving revenue initiatives",
+      "Leading client outreach outside of India"
+    ],
+    "focusAreas": ["External Clients", "Digital Solutions", "Revenue", "Global Outreach"],
+    "avatar": "/images/team-placeholder.png",
+    "github": ""
+  }
+]

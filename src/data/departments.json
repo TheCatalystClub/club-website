@@ -1,0 +1,51 @@
+[
+  {
+    "id": "strategy",
+    "name": "Strategy Department",
+    "description": "Defines long-term club direction, business models, and high-impact startup decisions.",
+    "handles": ["Vision", "Business models", "Startup decisions"],
+    "lead": "Ojus"
+  },
+  {
+    "id": "technology",
+    "name": "Technology Department",
+    "description": "Drives AI infrastructure, full-stack development, engineering standards, and technical mentorship.",
+    "handles": ["AI", "Development", "Engineering"],
+    "lead": "Prateek"
+  },
+  {
+    "id": "product",
+    "name": "Product Department",
+    "description": "Owns idea discovery, user problem definition, rapid MVP prototyping, and product roadmaps.",
+    "handles": ["User problems", "MVP design", "Product roadmap"],
+    "lead": "Parag"
+  },
+  {
+    "id": "operations",
+    "name": "Operations Department",
+    "description": "Converts plans into action with structured workflows, meeting coordination, and project tracking.",
+    "handles": ["Planning", "Execution", "Management"],
+    "lead": "Yuvi"
+  },
+  {
+    "id": "community",
+    "name": "Community Department",
+    "description": "Leads student recruitment, workshops, build sessions, and community engagement.",
+    "handles": ["Recruitment", "Events", "Member growth"],
+    "lead": "Mahati & Christo"
+  },
+  {
+    "id": "external-relations",
+    "name": "External Relations Department",
+    "description": "Connects the club with mentors, investors, incubators, alumni, and industry sponsors.",
+    "handles": ["Mentors", "Investors", "Partnerships"],
+    "lead": "Rishabh"
+  },
+  {
+    "id": "client-outreach",
+    "name": "Client Outreach & Business Development",
+    "description": "Partners with external clients globally to deliver digital solutions and drive club revenue.",
+    "handles": ["External clients", "Digital solutions", "Revenue", "Global outreach"],
+    "lead": "Ujaan & Aafiya"
+  }
+]
